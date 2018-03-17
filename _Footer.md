@@ -6,4 +6,3 @@ C/ Doctor Ramón Castroviejo, 27. 28029 - Madrid.
 
 Web:  www.logix5.com/roboticaeducativa
 [blog.logix5.com](blog.logix5.com)
-Blog: blog.logix5.com 
