@@ -1,1 +1,0 @@
-En esta extensión se explican los bloques que usan los sensores y actuadores simples que sólo requieren escrituras y lecturas simples de pines
