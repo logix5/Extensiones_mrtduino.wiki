@@ -1,4 +1,5 @@
 **Nombre de la extensión:** Extension_ARDUINO_MRT_mrtduino
+
 **Descripción general:** Esta extensión permite configurar los pines de Arduino como entradas o salidas de manera digital o analógica, y poder usar directamente muchos sensores o actuadores simples.
 ## Descripción de los bloques
 ![enter image description here](https://lh3.googleusercontent.com/qUVvESL0dnq9JvGLivoMETR-cBtQgWaoh1aMGxaRB5szzdCn9IDxbWa4Jdv5Lqtkk2LsbkzRh7eV "sensor de choque")
