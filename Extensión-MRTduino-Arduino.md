@@ -1,5 +1,3 @@
-# Extensión MRTduino Arduino
-
 **Nombre de la extensión:** Extension_ARDUINO_MRT_mrtduino
 **Descripción general:** Esta extensión permite configurar los pines de Arduino como entradas o salidas de manera digital o analógica, y poder usar directamente muchos sensores o actuadores simples.
 ## Descripción de los bloques
