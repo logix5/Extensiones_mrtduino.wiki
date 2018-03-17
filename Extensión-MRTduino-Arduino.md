@@ -6,6 +6,8 @@
 ![enter image description here](https://lh3.googleusercontent.com/qUVvESL0dnq9JvGLivoMETR-cBtQgWaoh1aMGxaRB5szzdCn9IDxbWa4Jdv5Lqtkk2LsbkzRh7eV "sensor de choque")
 
 Este bloque es para usar el sensor de choque xxx. Se indica el puerto donde se conectará y nos indica si detecta choque o no
+
 ![enter image description here](https://lh3.googleusercontent.com/w5jwctIGaduBrGb9-l8AQSL49i_72-EnnRjYEICQWhxJHAE9ZBqlPDD3vP85WGzC6KH5LXYClZ2h "leer pin digital")
+
 Este bloque lee digitalmente la entrada del puerto que se seleccione. Puede devolver 1 ó 0
 
