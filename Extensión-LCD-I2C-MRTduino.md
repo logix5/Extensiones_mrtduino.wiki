@@ -8,7 +8,7 @@
 <p><strong>Nombre de la extensión:</strong> Extension_LCDI2C_mrtduino</p>
 <p><strong>Descripción general:</strong> Esta extensión nos permite poder controlar una pantalla lcd mediante el bus I2C usando solo dos cables, a parte de los dos de la alimentación, en vez de todos los que tendríamos que usar conectandola directamente a la placa.</p>
 <h3 id="descripción-de-los-bloques">Descripción de los bloques</h3>
-<p><img src="https://lh3.googleusercontent.com/iKvCfUfBdlnsh5Pp9LmWmXmNmD9kZhtSnB4lepPeLNmVe4rbLJEBKo2smZL3HKJiYzBeqe5eeuY" alt="enter image description here"></p>
+<p><img src="https://lh3.googleusercontent.com/Ob7ukKpUPfhwdAt9bwGFnxbQg96rfkzEmYu2YlZ_2HuE7u0byK-sFtM9qlKATNQc80i9dAzv8NiN" alt="enter image description here"></p>
 <p>Este bloque nos permite inicializar la pantalla indicando la dirección de memoria que tiene asignada y configurando el número de líneas y caracteres que dispone nuestra pantalla.</p>
 <p><img src="https://lh3.googleusercontent.com/gf3A-BKVAhLVvwItvJqb25dvXtJDTs2CwLCKeBuSP_f96YDB0h23Xb5u8fyRq6bvLZlYU7A5yw--" alt="enter image description here"><br>
 Este bloque sirve para encender o apagar la luz de fondo de la pantalla.</p>
@@ -18,7 +18,7 @@ Este bloque sirve para encender o apagar la luz de fondo de la pantalla.</p>
 Este bloque limpia la pantalla de lo que había puesto anteriormente, es importante cada vez que se quiere escribir algo nuevo limpiar la pantalla para evitar problemas.</p>
 <p><img src="https://lh3.googleusercontent.com/wm8hVY7dsZdN1GoJ1OJRgA7ugLuME5okUbuhweVDIm03aioCdee8TMD9x62OSDs8G-IzDLIL2CYf" alt="enter image description here"><br>
 Este bloque nos permite mover el texto de toda la pantalla un espacio hacia la derecha, esto es útil para cuando tengas frases que no entran dentro de la pantalla.</p>
-<p><img src="https://lh3.googleusercontent.com/wm7W8YdpckKQGrISw4T2_p6M6Ka0JDtB8glv9XD0rCGzmyX3QbYW3gOu6OcFPrbItldQoQYJ7uk" alt="enter image description here"><br>
+<p><img src="https://lh3.googleusercontent.com/eBhl8oxNsF4_idEumJC00UlFT_xov3kfn5ZYYrTgEFr_6i2OkYPgmDRbOy2NQoZrxakxICnWAuL6" alt="enter image description here"><br>
 Este bloque es similar al anterior, lo único que el desplazamiento es hacia la izquierda.</p>
 <p><img src="https://lh3.googleusercontent.com/8NFCBvoF1j0THjk-0Qdj5kJe5k8gj68QL3TOJfQAsyLb4Afff3V_bCzzAQHd6Nq5QY-UlAZMhyYX" alt="enter image description here"><br>
 Este bloque nos permite realizar varias operaciones con el cursor, podemos: mostrarlo, esconderlo, hacer que parpadee o que no.</p>
