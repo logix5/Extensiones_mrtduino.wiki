@@ -22,7 +22,11 @@ Este bloque nos permite mover el texto de toda la pantalla un espacio hacia la d
 Este bloque es similar al anterior, lo único que el desplazamiento es hacia la izquierda.</p>
 <p><img src="https://lh3.googleusercontent.com/8NFCBvoF1j0THjk-0Qdj5kJe5k8gj68QL3TOJfQAsyLb4Afff3V_bCzzAQHd6Nq5QY-UlAZMhyYX" alt="enter image description here"><br>
 Este bloque nos permite realizar varias operaciones con el cursor, podemos: mostrarlo, esconderlo, hacer que parpadee o que no.</p>
+
+## Ejemplo
+Escribe *Bienvenidos robots* en el display. *Bienvenidos* en la fila 1 y *robots* en la fila 2
+
+![enter image description here](https://lh3.googleusercontent.com/1d5DCOJO2cQzvIP9kqQIe05-ueYUWjow4fvGzo3RGDFaD2td4UsXmMdAr9MPmvhvR9CsaoMDB7hH)
 </div>
 </body>
-
 </html>
