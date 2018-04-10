@@ -9,7 +9,7 @@
 <p><strong>Descripción general:</strong> Esta extensión nos permite poder controlar una pantalla lcd mediante el bus I2C usando solo dos cables, a parte de los dos de la alimentación, en vez de todos los que tendríamos que usar conectandola directamente a la placa.</p>
 <h3 id="descripción-de-los-bloques">Descripción de los bloques</h3>
 <p><img src="https://lh3.googleusercontent.com/Ob7ukKpUPfhwdAt9bwGFnxbQg96rfkzEmYu2YlZ_2HuE7u0byK-sFtM9qlKATNQc80i9dAzv8NiN" alt="enter image description here"></p>
-<p>Este bloque nos permite inicializar la pantalla indicando la dirección de memoria que tiene asignada y configurando el número de líneas y caracteres que dispone nuestra pantalla.</p>
+<p>Este bloque nos permite inicializar la pantalla indicando la dirección de memoria que tiene asignada y configurando el número de líneas y caracteres que dispone nuestra pantalla.Importante, aquí los puertos a usar son fijos, el pin SDA del LCD I2C va al puerto 13 (pin S) y el pin SCL de LCD I2C al puerto 14 (pin S) de la placa</p>
 <p><img src="https://lh3.googleusercontent.com/gf3A-BKVAhLVvwItvJqb25dvXtJDTs2CwLCKeBuSP_f96YDB0h23Xb5u8fyRq6bvLZlYU7A5yw--" alt="enter image description here"><br>
 Este bloque sirve para encender o apagar la luz de fondo de la pantalla.</p>
 <p><img src="https://lh3.googleusercontent.com/DfxrsJntzlgCfbkIBnfpk2l7xbHU9A24xxjE5R74cvUDEMcY0VoFzQ4wPLl1JmMt8e5WyiCiji23" alt="enter image description here"></p>
