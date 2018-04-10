@@ -17,7 +17,7 @@ Este bloque sirve para encender o apagar la luz de fondo de la pantalla.</p>
 <p><img src="https://lh3.googleusercontent.com/0MvWJe3SUf6FKbNuuqPskE8YSWnkKFiNv1FI4GEuvLKaSRSU0ADDYXZ2vH7rd6PIHBO9N_fbjkWZ" alt="enter image description here"><br>
 Este bloque limpia la pantalla de lo que había puesto anteriormente, es importante cada vez que se quiere escribir algo nuevo limpiar la pantalla para evitar problemas.</p>
 <p><img src="https://lh3.googleusercontent.com/wm8hVY7dsZdN1GoJ1OJRgA7ugLuME5okUbuhweVDIm03aioCdee8TMD9x62OSDs8G-IzDLIL2CYf" alt="enter image description here"><br>
-Este bloque nos permite mover el texto de toda la pantalla un espacio hacia la derecha, esto es útil para cuando tengas frases que no entran dentro de la pantalla.</p>
+Este bloque nos permite mover el texto de toda la pantalla un espacio hacia la derecha, esto es útil para cuando tengas frases que no entran dentro de la pantalla o quieras hacer un scroll en ese sentido. Muy importante lo que realmente realiza esta función es mover la ventana de visualización, el cursor permanece donde se le haya indicado.</p>
 <p><img src="https://lh3.googleusercontent.com/eBhl8oxNsF4_idEumJC00UlFT_xov3kfn5ZYYrTgEFr_6i2OkYPgmDRbOy2NQoZrxakxICnWAuL6" alt="enter image description here"><br>
 Este bloque es similar al anterior, lo único que el desplazamiento es hacia la izquierda.</p>
 <p><img src="https://lh3.googleusercontent.com/8NFCBvoF1j0THjk-0Qdj5kJe5k8gj68QL3TOJfQAsyLb4Afff3V_bCzzAQHd6Nq5QY-UlAZMhyYX" alt="enter image description here"><br>
