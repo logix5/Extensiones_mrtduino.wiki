@@ -1,4 +1,4 @@
-Aquí podrás encontrar una descripción detallada de como usar los bloques de cada extensión. Se explicará el conexionado, se realizarán ejemplos, y se detallaran las utilidades que sean necesarias.
+Aquí podrás encontrar una descripción detallada sobre el funcionamiento de los bloques gráficos de programación de cada extensión. Se explicará el conexionado, se realizarán ejemplos, y se detallarán las utilidades que sean necesarias.
 
 [[Extensión MRTduino Arduino]]
 
